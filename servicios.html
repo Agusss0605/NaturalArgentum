@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - Turismo Sustentable</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  
+  <header class="encabezado">
+    <h1>Turismo Sustentable en Argentina</h1>
+     <nav>
+       <ul class="nav justify-content-center">
+         <li class="nav-item"><a href="index.html" class="nav-link text-white">Inicio</a></li>
+         <li class="nav-item"><a href="servicios.html" class="nav-link text-white">Servicios</a></li>
+         <li class="nav-item"><a href="contacto.html" class="nav-link text-white">Contacto</a></li>
+       </ul>
+     </nav>
+  </header>
+
+  <section class="p-5 text-center bg-success text-white">
+    <h2>Descubrí nuestros servicios</h2>
+    <p>Explorá experiencias únicas y sustentables en Argentina.</p>
+    <a href="#cards" class="btn btn-warning">Ver más</a>
+  </section>
+
+  <!--CARDS-->
+  <section class="container my-5" id="cards">
+    <div class="row g-4">
+      <!--C1-->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow">
+          <img src="imagenes/descarga1.jpg" class="card-img-top" alt="Glaciar Perito Moreno">
+          <div class="card-body">
+            <h5 class="card-title">Glaciar Perito Moreno</h5>
+            <p class="card-text">Excursiones guiadas y trekking sobre el glaciar.</p>
+            <a href="#" class="btn btn-success">Más info</a>
+          </div>
+        </div>
+      </div>
+
+      <!--C2-->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow">
+          <img src="imagenes/descarga2.jpg" class="card-img-top" alt="Cataratas del Iguazú">
+          <div class="card-body">
+            <h5 class="card-title">Cataratas del Iguazú</h5>
+            <p class="card-text">Tours de observación y actividades eco-friendly.</p>
+            <a href="#" class="btn btn-success">Más info</a>
+          </div>
+        </div>
+      </div>
+
+      <!--C3-->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow">
+          <img src="imagenes/descarga3.jpg" class="card-img-top" alt="Valle de la Luna">
+          <div class="card-body">
+            <h5 class="card-title">Valle de la Luna</h5>
+            <p class="card-text">Senderismo y fotografía de paisajes únicos.</p>
+            <a href="#" class="btn btn-success">Más info</a>
+          </div>
+        </div>
+      </div>
+
+      <!--C4-->
+      <div class="col-md-6 col-lg-3">
+        <div class="card h-100 shadow">
+          <img src="imagenes/descarga4.jpg" class="card-img-top" alt="Ruta de los Siete Lagos">
+          <div class="card-body">
+            <h5 class="card-title">Ruta de los Siete Lagos</h5>
+            <p class="card-text">Recorridos en bicicleta o auto por paisajes impresionantes.</p>
+            <a href="#" class="btn btn-success">Más info</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--ACCORDION-->
+  <section class="container my-5">
+    <h2 class="mb-4">Preguntas frecuentes</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            ¿Qué incluye cada paquete turístico?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Cada paquete incluye transporte local, guía y alojamiento.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            ¿Es posible adaptar los recorridos a necesidades especiales?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sí, trabajamos con opciones accesibles y personalizadas.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            ¿Se ofrecen guías bilingües?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sí, contamos con guías en español e inglés para la mayoría de los tours.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-white text-center p-3">
+    <p>Autor: Agustín Torrillas</p>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!--se implementa el accordion y se implementa mas contenido a diferencia del primer codigo lo cual lo hacia parecer vacio, luego se añaden cards y se aplica de mejor manera el bootstrap-->
